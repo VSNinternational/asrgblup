@@ -1,0 +1,15 @@
+citHeader("To cite ASRgblup in publications use:")
+
+bibentry(
+  bibtype = "Manual",
+  title   = "ASRgblup: An R package to fit flexible GBLUP models",
+  author  = c(
+    as.person("Salvador A. Gezan"),
+    as.person("Giovanni Galli"),
+    as.person("Valerie Poupon")),
+  year     = 2026,
+  organization = "VSN International",
+  address = "Hemel Hempstead, United Kingdom",
+  note = paste("Version", meta$Version),
+  textVersion = paste0("Gezan, S.A., Galli, G., and Poupon, V. 2026. ASRgblup: An R package to fit flexible GBLUP models. Version ", meta$Version, ". VSN International, Hemel Hempstead, United Kingdom.")
+)

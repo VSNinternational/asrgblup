@@ -1,0 +1,42 @@
+Type: Package
+Package: ASRgblup
+Title: An R package to fit flexible GBLUP models
+Version: 1.0.0
+Authors@R: c(
+    person("Salvador", "Gezan", email = "salvador.gezan@vsni.co.uk", role = c("aut", "cre")),
+    person("Giovanni", "Galli", , role = "aut"),
+    person("Valerie", "Poupon", , role = "aut"),
+    person("VSN International", email = "support@vsni.co.uk", role = "cph")
+  )
+Description: ASRgblup is a complete package designed to fit Genomic Best Linear Unbiased Predictions
+    (GBLUP) models using the flexibility available in ASReml-R. The aim of this package is to 
+    implement these analyses with a smooth and reliable workflow. This library assists in preparing
+    data and matrices, and verifies that they are adequate to perform GBLUP. Following the 
+    GBLUP model fits, marker effects can also be estimated. In addition, extra functions are
+    available to perform assessments and validations of the fitted models.
+License: MIT + file LICENSE
+Depends: 
+    R (>= 4.3.0)
+Imports:
+    data.table,
+    ggplot2,
+    methods,
+    ASRgenomics (>= 1.1.5),
+    ASRtools,
+    ASRgwas
+Suggests: 
+    knitr,
+    rmarkdown,
+    spelling,
+    testthat (>= 3.0.0),
+    R.rsp
+VignetteBuilder: knitr, R.rsp
+Enhances:
+    asreml
+Remotes:
+    VSNinternational/asrtools@*release,
+    VSNinternational/asrgwas@*release
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-GB
+Config/roxygen2/version: 8.0.0
